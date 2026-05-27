@@ -1,0 +1,2 @@
+# structured_programing_bai_inga_tomayor_kamara_905005150_bsem1205F
+Lab exercises and Assignment Submission.
